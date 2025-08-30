@@ -30,6 +30,8 @@ from azure.search.documents.indexes import SearchIndexClient
 from azure.search.documents.indexes.models import SearchIndex, SimpleField, SearchFieldDataType, SearchableField
 
 
+import utils.transport
+import utils.session
 # Load environment variables
 load_dotenv()
 
